@@ -12,7 +12,20 @@
       "name": "DB belajar local",
       "database": "belajar",
       "username": "ferin",
-      "password": "123zaki123"
+      "password": "123zaki123",
+      "connectionTimeout": 0
+    },
+    {
+      "ssh": "Disabled",
+      "previewLimit": 50,
+      "server": "localhost",
+      "port": 5435,
+      "driver": "PostgreSQL",
+      "name": "db_belajar_local",
+      "database": "belajar",
+      "username": "ferin",
+      "password": "123zaki123",
+      "connectionTimeout": 0
     }
   ]
 }
